@@ -1,0 +1,350 @@
+.prescriptions-page {
+    min-height: 100vh;
+    background: #f5f7fb;
+    padding: 30px 40px;
+    color: #1e293b;
+}
+
+.prescriptions-header {
+    max-width: 1200px;
+    margin: 0 auto 30px;
+}
+
+.prescriptions-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    border: none;
+    background: transparent;
+    color: #475569;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 25px;
+}
+
+.prescriptions-back:hover {
+    color: #2563eb;
+}
+
+.prescriptions-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.prescriptions-heading-icon,
+.prescriptions-summary-icon,
+.prescription-card-icon,
+.prescriptions-empty-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border-radius: 12px;
+}
+
+.prescriptions-heading-icon {
+    width: 55px;
+    height: 55px;
+    background: #e8efff;
+    color: #2563eb;
+}
+
+.prescriptions-heading h1 {
+    font-size: 26px;
+    margin: 0 0 6px;
+}
+
+.prescriptions-heading p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.prescriptions-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Summary */
+.prescriptions-summary {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: #fff;
+    border: 1px solid #e8edf4;
+    border-radius: 14px;
+    padding: 22px;
+    margin-bottom: 22px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.03);
+}
+
+.prescriptions-summary-icon {
+    width: 52px;
+    height: 52px;
+    background: #e8f5ee;
+    color: #16a36a;
+}
+
+.prescriptions-summary p {
+    margin: 0 0 5px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.prescriptions-summary h2 {
+    margin: 0;
+    font-size: 25px;
+}
+
+/* Search */
+.prescriptions-search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 0 16px;
+    margin-bottom: 22px;
+    height: 52px;
+    color: #64748b;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.prescriptions-search:focus-within {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+.prescriptions-search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+    color: #1e293b;
+}
+
+.prescriptions-search input::placeholder {
+    color: #94a3b8;
+}
+
+/* List Heading */
+.prescriptions-list-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.prescriptions-list-heading h2 {
+    margin: 0 0 5px;
+    font-size: 19px;
+}
+
+.prescriptions-list-heading p {
+    margin: 0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.prescriptions-list-heading span {
+    background: #e8efff;
+    color: #2563eb;
+    border-radius: 20px;
+    padding: 7px 13px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Prescription Card */
+.prescription-card {
+    background: #fff;
+    border: 1px solid #e8edf4;
+    border-radius: 15px;
+    padding: 23px;
+    margin-bottom: 18px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.03);
+}
+
+.prescription-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding-bottom: 19px;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.prescription-title {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.prescription-card-icon {
+    width: 43px;
+    height: 43px;
+    background: #e8efff;
+    color: #2563eb;
+}
+
+.prescription-title h3 {
+    margin: 0 0 5px;
+    font-size: 16px;
+}
+
+.prescription-title span {
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+.prescription-appointment {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* Prescription Details */
+.prescription-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    padding-top: 21px;
+}
+
+.prescription-detail h4 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 10px;
+    color: #475569;
+    font-size: 13px;
+}
+
+.prescription-detail:first-child h4 {
+    color: #16a36a;
+}
+
+.prescription-detail p {
+    margin: 0;
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+    white-space: pre-line;
+}
+
+/* Empty, Error and Loading */
+.prescriptions-empty,
+.prescriptions-error,
+.prescriptions-loading {
+    background: #fff;
+    border: 1px solid #e8edf4;
+    border-radius: 15px;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.prescriptions-empty-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 18px;
+    background: #eff4ff;
+    color: #64748b;
+}
+
+.prescriptions-empty h3,
+.prescriptions-error h3 {
+    margin: 0 0 9px;
+    font-size: 18px;
+}
+
+.prescriptions-empty p,
+.prescriptions-error p,
+.prescriptions-loading p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.prescriptions-error>svg {
+    color: #dc5555;
+    margin-bottom: 15px;
+}
+
+.prescriptions-error button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 20px;
+    padding: 10px 18px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.prescriptions-loader {
+    width: 35px;
+    height: 35px;
+    border: 4px solid #e2e8f0;
+    border-top-color: #2563eb;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    animation: prescriptionsSpin 0.8s linear infinite;
+}
+
+@keyframes prescriptionsSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Search Empty Result */
+.prescriptions-no-results {
+    text-align: center;
+    padding: 35px 15px;
+    color: #64748b;
+    font-size: 14px;
+    background: #fff;
+    border: 1px solid #e8edf4;
+    border-radius: 12px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .prescriptions-page {
+        padding: 22px 16px;
+    }
+
+    .prescription-card-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .prescription-details {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .prescriptions-heading h1 {
+        font-size: 22px;
+    }
+
+    .prescriptions-list-heading {
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .prescription-card {
+        padding: 17px;
+    }
+}

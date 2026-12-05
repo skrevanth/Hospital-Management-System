@@ -1,0 +1,282 @@
+.admin-refresh-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #1e40af;
+    color: white;
+    border: none;
+    padding: 11px 17px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.admin-refresh-btn:hover {
+    background: #1d4ed8;
+}
+
+.admin-refresh-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.admin-loading {
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #64748b;
+}
+
+.loading-icon {
+    animation: admin-spin 1s linear infinite;
+    color: #2563eb;
+}
+
+@keyframes admin-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.admin-error {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 18px;
+    margin-bottom: 22px;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #b91c1c;
+    border-radius: 8px;
+}
+
+.admin-error p {
+    margin: 0;
+}
+
+.admin-error button {
+    padding: 9px 15px;
+    border: none;
+    border-radius: 6px;
+    background: #dc2626;
+    color: white;
+    cursor: pointer;
+}
+
+.admin-section {
+    margin-bottom: 30px;
+}
+
+.admin-section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 17px;
+}
+
+.admin-section-heading h2 {
+    margin: 0;
+    color: #172554;
+    font-size: 19px;
+}
+
+.admin-section-heading span {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.admin-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.admin-overview-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.admin-appointment-grid {
+    width: 100%;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.admin-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: white;
+    border-radius: 12px;
+    padding: 21px;
+    border: 1px solid #edf0f5;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.admin-stat-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    border-radius: 11px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.admin-stat-icon.blue {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.admin-stat-icon.purple {
+    background: #ede9fe;
+    color: #7c3aed;
+}
+
+.admin-stat-icon.green {
+    background: #dcfce7;
+    color: #16a34a;
+}
+
+.admin-stat-icon.orange {
+    background: #ffedd5;
+    color: #ea580c;
+}
+
+.admin-stat-icon.red {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.admin-stat-card p {
+    margin: 0 0 7px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.admin-stat-card h3 {
+    margin: 0;
+    color: #172554;
+    font-size: 25px;
+}
+
+.admin-today-card {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    border: 1px solid #edf0f5;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.admin-today-icon {
+    width: 52px;
+    height: 52px;
+    background: #e0e7ff;
+    color: #3730a3;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.admin-today-card p {
+    margin: 0 0 5px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.admin-today-card h2 {
+    margin: 0;
+    color: #172554;
+    font-size: 25px;
+}
+
+.admin-table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 10px;
+    border: 1px solid #edf0f5;
+}
+
+.admin-table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+}
+
+.admin-table th {
+    padding: 15px 12px;
+    text-align: left;
+    background: #f8fafc;
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.admin-table td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #edf0f5;
+    color: #334155;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.admin-doctor-name {
+    font-weight: 600;
+    color: #1e40af !important;
+}
+
+.admin-empty {
+    text-align: center;
+    padding: 30px !important;
+    color: #64748b !important;
+}
+
+.admin-footer {
+    text-align: center;
+    padding: 20px 0 5px;
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+@media (max-width: 1100px) {
+    .admin-stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .admin-overview-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .admin-appointment-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .admin-stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-stat-card {
+        padding: 17px;
+    }
+
+    .admin-error {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .admin-section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,352 @@
+.doctor-patient-details-page {
+    min-height: 100vh;
+    padding: 30px;
+    background: #f8fafc;
+}
+
+.patient-details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.patient-details-back,
+.patient-details-refresh {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 10px 15px;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    background: white;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.patient-details-refresh:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.patient-profile-card {
+    background: white;
+    border: 1px solid #e8edf4;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+.patient-profile-top {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    margin-bottom: 25px;
+}
+
+.patient-profile-avatar {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.patient-profile-top h1 {
+    margin: 0 0 6px;
+    color: #172033;
+    font-size: 23px;
+}
+
+.patient-profile-top p {
+    margin: 0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.patient-profile-info {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    padding-top: 20px;
+    border-top: 1px solid #edf0f5;
+}
+
+.patient-profile-info div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #64748b;
+    font-size: 13px;
+    min-width: 0;
+}
+
+.patient-profile-info svg {
+    color: #64748b;
+    flex-shrink: 0;
+}
+
+.patient-profile-info span {
+    overflow-wrap: anywhere;
+}
+
+.patient-details-section {
+    background: white;
+    border: 1px solid #e8edf4;
+    border-radius: 15px;
+    padding: 25px;
+}
+
+.patient-details-title {
+    margin-bottom: 23px;
+}
+
+.patient-details-title h2 {
+    margin: 0 0 7px;
+    color: #172033;
+    font-size: 21px;
+}
+
+.patient-details-title p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.patient-details-tabs {
+    display: flex;
+    gap: 10px;
+    border-bottom: 1px solid #e8edf4;
+    margin-bottom: 25px;
+    overflow-x: auto;
+}
+
+.patient-details-tabs button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 13px 17px;
+    background: transparent;
+    border: none;
+    border-bottom: 3px solid transparent;
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.patient-details-tabs button.active {
+    color: #2563eb;
+    border-bottom-color: #2563eb;
+}
+
+.patient-medical-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.patient-medical-card {
+    border: 1px solid #e8edf4;
+    border-radius: 12px;
+    padding: 21px;
+    background: #fff;
+}
+
+.patient-medical-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 20px;
+}
+
+.patient-medical-icon {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 11px;
+    flex-shrink: 0;
+}
+
+.records-icon {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.history-icon {
+    background: #f5f3ff;
+    color: #7c3aed;
+}
+
+.prescription-icon {
+    background: #ecfdf5;
+    color: #059669;
+}
+
+.patient-medical-card-heading h3 {
+    margin: 0 0 5px;
+    color: #172033;
+    font-size: 16px;
+}
+
+.patient-medical-card-heading span {
+    color: #64748b;
+    font-size: 12px;
+}
+
+.patient-medical-description {
+    margin-bottom: 17px;
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.patient-medical-description p {
+    margin: 0;
+}
+
+.patient-medical-content {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.patient-medical-content strong {
+    display: block;
+    margin-bottom: 7px;
+    color: #334155;
+    font-size: 13px;
+}
+
+.patient-medical-content p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.prescription-text {
+    white-space: pre-wrap;
+}
+
+.patient-medical-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding-top: 15px;
+    border-top: 1px solid #edf0f5;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.patient-medical-footer span,
+.patient-record-link {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.patient-record-link {
+    color: #2563eb;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.patient-record-link:hover {
+    text-decoration: underline;
+}
+
+.patient-details-empty,
+.patient-details-message,
+.patient-details-error {
+    text-align: center;
+    padding: 50px 20px;
+    color: #64748b;
+}
+
+.patient-details-empty svg {
+    color: #94a3b8;
+}
+
+.patient-details-empty h3 {
+    color: #172033;
+    margin: 13px 0 7px;
+}
+
+.patient-details-empty p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.patient-details-error {
+    color: #dc2626;
+}
+
+.patient-details-error button {
+    display: block;
+    margin: 15px auto 0;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+@media (max-width: 1000px) {
+    .patient-profile-info {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .doctor-patient-details-page {
+        padding: 18px;
+    }
+
+    .patient-profile-card,
+    .patient-details-section {
+        padding: 18px;
+    }
+
+    .patient-profile-top h1 {
+        font-size: 20px;
+    }
+
+    .patient-profile-info {
+        grid-template-columns: 1fr;
+    }
+
+    .patient-medical-content {
+        grid-template-columns: 1fr;
+    }
+
+    .patient-details-tabs {
+        gap: 3px;
+    }
+
+    .patient-details-tabs button {
+        padding: 12px 10px;
+        font-size: 12px;
+    }
+
+    .patient-details-tabs button svg {
+        width: 16px;
+    }
+
+    .patient-medical-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

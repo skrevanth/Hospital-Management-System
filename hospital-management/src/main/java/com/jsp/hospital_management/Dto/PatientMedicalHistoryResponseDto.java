@@ -1,0 +1,73 @@
+
+package com.jsp.hospital_management.Dto;
+
+import java.time.LocalDate;
+
+public class PatientMedicalHistoryResponseDto {
+
+	private Long historyId;
+	private String conditionName;
+	private String description;
+	private String treatment;
+	private String allergies;
+	private LocalDate diagnosisDate;
+
+	public PatientMedicalHistoryResponseDto(Long historyId, String conditionName, String description, String treatment,
+			String allergies, LocalDate diagnosisDate) {
+
+		this.historyId = historyId;
+		this.conditionName = conditionName;
+		this.description = description;
+		this.treatment = treatment;
+		this.allergies = allergies;
+		this.diagnosisDate = diagnosisDate;
+	}
+
+	public Long getHistoryId() {
+		return historyId;
+	}
+
+	public void setHistoryId(Long historyId) {
+		this.historyId = historyId;
+	}
+
+	public String getConditionName() {
+		return conditionName;
+	}
+
+	public void setConditionName(String conditionName) {
+		this.conditionName = conditionName;
+	}
+
+	public String getDescription() {
+		return description;
+	}
+
+	public void setDescription(String description) {
+		this.description = description;
+	}
+
+	public String getTreatment() {
+		return treatment;
+	}
+
+	public void setTreatment(String treatment) {
+		this.treatment = treatment;
+	}
+
+	public String getAllergies() {
+		return allergies;
+	}
+
+	public void setAllergies(String allergies) {
+		this.allergies = allergies;
+	}
+
+	public LocalDate getDiagnosisDate() {
+		return diagnosisDate;
+	}
+
+	public void setDiagnosisDate(LocalDate diagnosisDate) {
+		this.diagnosisDate = diagnosisDate;
+	}
+}

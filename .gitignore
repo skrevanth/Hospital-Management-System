@@ -1,0 +1,37 @@
+
+# Eclipse workspace and temporary files
+.metadata/
+_pasted_code_/
+
+# Java / Spring Boot
+**/target/
+**/build/
+*.class
+*.jar
+*.war
+
+# React / Node
+**/node_modules/
+**/dist/
+**/dist-ssr/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# ZIP archives
+**/*.zip

@@ -15,12 +15,7 @@ import com.jsp.hospital_management.exception.CustomAuthenticationEntryPoint;
 import com.jsp.hospital_management.exception.CustomAccessDeniedHandler;
 import com.jsp.hospital_management.filter.JwtAuthenticationFilter;
 
-import java.util.List;
 
-import org.springframework.context.annotation.Bean;
-import org.springframework.web.cors.CorsConfiguration;
-import org.springframework.web.cors.CorsConfigurationSource;
-import org.springframework.web.cors.UrlBasedCorsConfigurationSource;
 @Configuration
 public class SecurityConfig {
 
@@ -121,29 +116,5 @@ public class SecurityConfig {
 
 		return http.build();
 	}
-	@Bean
-	public CorsConfigurationSource corsConfigurationSource() {
-
-	    CorsConfiguration configuration = new CorsConfiguration();
-
-	    configuration.setAllowedOrigins(
-	            List.of("https://hospital-management-system-lac-two.vercel.app"));
-
-	    configuration.setAllowedMethods(
-	            List.of("GET", "POST", "PUT", "DELETE", "OPTIONS", "PATCH"));
-
-	    configuration.setAllowedHeaders(
-	            List.of("Authorization", "Content-Type", "Accept", "Origin"));
-
-	    configuration.setAllowCredentials(true);
-
-	    configuration.setMaxAge(3600L);
-
-	    UrlBasedCorsConfigurationSource source =
-	            new UrlBasedCorsConfigurationSource();
-
-	    source.registerCorsConfiguration("/**", configuration);
-
-	    return source;
-	}
+	
 }
